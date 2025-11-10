@@ -1,0 +1,5 @@
+{
+  "name": "ItineraAI Travel Planner",
+  "description": "An AI-powered travel planner that creates detailed, day-by-day itineraries for any destination in the world. Users can view their daily routes on Google Maps.",
+  "requestFramePermissions": []
+}
